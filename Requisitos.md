@@ -1,4 +1,6 @@
 # Requisitos Funcionais
+![73557119](https://github.com/user-attachments/assets/30e96c0e-0a8c-444c-8bc8-1140ab7cc469)
+
 
 1. **Registro de Bens**
    - O sistema deve permitir o cadastro de bens com as seguintes informações:
