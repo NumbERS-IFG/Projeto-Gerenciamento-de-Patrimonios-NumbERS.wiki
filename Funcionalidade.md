@@ -1,4 +1,5 @@
-## Funcionalidades![73557119](https://github.com/user-attachments/assets/37b3b174-8154-449c-8f86-82211d955506)
+## Funcionalidades
+![73557119](https://github.com/user-attachments/assets/37b3b174-8154-449c-8f86-82211d955506)
 
 
 ### 1. Cadastro de Patrimônio
