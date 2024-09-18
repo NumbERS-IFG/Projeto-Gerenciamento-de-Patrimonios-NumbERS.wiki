@@ -1,4 +1,5 @@
-# Requisitos Não Funcionais  ![73557119](https://github.com/user-attachments/assets/070143b5-fb20-4d53-96bb-628f5cf19beb)
+# Requisitos Não Funcionais 
+ ![73557119](https://github.com/user-attachments/assets/070143b5-fb20-4d53-96bb-628f5cf19beb)
 
 
 1. **Desempenho**
