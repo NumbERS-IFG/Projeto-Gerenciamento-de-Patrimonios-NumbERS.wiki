@@ -14,7 +14,5 @@
    - Usuários devem ser capazes de editar informações de um bem existente.
 4. **Exclusão de Bens**
    - Usuários devem poder excluir um bem do sistema.
-5. **Geração de Relatórios**
-   - O sistema deve permitir a geração de relatórios em formato PDF e Excel.
-6. **Sistema de Autenticação**
+5. **Sistema de Autenticação**
    - O sistema deve ter um mecanismo de login e controle de acesso para usuários.
