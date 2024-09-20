@@ -27,8 +27,4 @@ Esta seção contém documentos relevantes para o **Projeto de Gerenciamento de 
 - **Modelos de Caso de Uso:** 
 - **Modelo de Banco de Dados ER:** 
 
-## 4. Relatórios
-- **Relatório de Análise de Requisitos:** 
-- **Relatório de Progresso:** 
 
-*Inclua os links ou faça upload dos documentos diretamente aqui para fácil acesso. Certifique-se de que todos os documentos estejam atualizados e facilmente compreensíveis.*
